@@ -71,4 +71,3 @@ To build a touchless human-computer interaction system using computer vision and
 ## 👩‍💻 Author
 
 Shruti Verma
-Updated for Github achievement.
